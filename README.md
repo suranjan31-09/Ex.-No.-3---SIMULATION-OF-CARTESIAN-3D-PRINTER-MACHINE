@@ -56,12 +56,12 @@
 
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
+<img width="1137" height="808" alt="Screenshot 2026-12-05 154247" src="https://github.com/user-attachments/assets/488d8d5e-b0cd-432f-9f4a-39a6111a2569" />
 
 ## Output:
 
-### Name: 
-### Register Number:
+### Name: SURANJAN A
+### Register Number: 26019306
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
