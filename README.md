@@ -59,6 +59,7 @@
 <img width="1137" height="808" alt="Screenshot 2026-12-05 154247" src="https://github.com/user-attachments/assets/488d8d5e-b0cd-432f-9f4a-39a6111a2569" />
 
 ## Output:
+<img width="1137" height="808" alt="Screenshot 2026-12-05 154247" src="https://github.com/user-attachments/assets/df688ce2-c4ac-48bb-844d-877de790cc89" />
 
 ### Name: SURANJAN A
 ### Register Number: 26019306
